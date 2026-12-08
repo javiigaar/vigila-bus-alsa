@@ -119,7 +119,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:01:52+01:00",
+      "lastCheck": "2026-12-09T00:00:16+01:00",
       "initialized": true
     },
     "2027-01-31": {
@@ -173,7 +173,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:01:56+01:00",
+      "lastCheck": "2026-12-09T00:00:20+01:00",
       "initialized": true
     },
     "2027-01-07": {
@@ -290,7 +290,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:01:54+01:00",
+      "lastCheck": "2026-12-09T00:00:18+01:00",
       "initialized": true
     },
     "2027-02-07": {
@@ -344,7 +344,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:01:59+01:00",
+      "lastCheck": "2026-12-09T00:00:22+01:00",
       "initialized": true
     },
     "2027-02-14": {
@@ -398,7 +398,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:02:01+01:00",
+      "lastCheck": "2026-12-09T00:00:25+01:00",
       "initialized": true
     },
     "2027-02-21": {
@@ -452,7 +452,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:02:03+01:00",
+      "lastCheck": "2026-12-09T00:00:28+01:00",
       "initialized": true
     },
     "2027-02-28": {
@@ -506,7 +506,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:02:05+01:00",
+      "lastCheck": "2026-12-09T00:00:30+01:00",
       "initialized": true
     },
     "2027-03-07": {
@@ -560,7 +560,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:02:08+01:00",
+      "lastCheck": "2026-12-09T00:00:32+01:00",
       "initialized": true
     },
     "2027-03-14": {
@@ -614,7 +614,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:02:10+01:00",
+      "lastCheck": "2026-12-09T00:00:34+01:00",
       "initialized": true
     },
     "2027-03-21": {
@@ -668,77 +668,46 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-07T00:02:12+01:00",
+      "lastCheck": "2026-12-09T00:00:36+01:00",
       "initialized": true
     },
     "2027-03-28": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-07T00:02:14+01:00",
+      "lastCheck": "2026-12-09T00:00:38+01:00",
       "initialized": true
     },
     "2027-04-04": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-07T00:02:19+01:00",
+      "lastCheck": "2026-12-09T00:00:42+01:00",
       "initialized": true
     },
     "2027-04-11": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-07T00:02:21+01:00",
+      "lastCheck": "2026-12-09T00:00:45+01:00",
       "initialized": true
     },
     "2027-04-18": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-07T00:02:23+01:00",
+      "lastCheck": "2026-12-09T00:00:47+01:00",
       "initialized": true
     },
     "2027-04-25": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-07T00:02:26+01:00",
-      "initialized": true
-    },
-    "2026-12-08": {
-      "services": {
-        "5761": {
-          "time": "17:20",
-          "arrival": "19:25",
-          "state": "F",
-          "price": 15.5,
-          "since": "2026-10-24T22:03:06+02:00",
-          "firstSeen": "2026-10-15T12:24:54+02:00"
-        },
-        "4179": {
-          "time": "18:00",
-          "arrival": "19:30",
-          "state": "V",
-          "price": 15.5,
-          "since": "2026-11-02T10:13:23+01:00",
-          "firstSeen": "2026-11-02T10:13:23+01:00"
-        }
-      },
-      "events": [
-        {
-          "at": "2026-11-02T10:13:23+01:00",
-          "svc": "4179",
-          "time": "18:00",
-          "from": "absent",
-          "to": "V"
-        }
-      ],
-      "lastCheck": "2026-11-02T10:13:23+01:00",
+      "lastCheck": "2026-12-09T00:00:50+01:00",
       "initialized": true
     },
     "2027-03-30": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-07T00:02:17+01:00",
+      "lastCheck": "2026-12-09T00:00:40+01:00",
       "initialized": true,
       "firstCheck": "2026-12-02T11:12:31+01:00"
     }
   },
-  "updated": "2026-12-07T00:02:27+01:00"
+  "updated": "2026-12-09T00:00:52+01:00"
 }
