@@ -32,9 +32,18 @@
       "initialized": true
     },
     "2027-01-10": {
-      "services": {},
+      "services": {
+        "5761": {
+          "time": "17:20",
+          "arrival": "19:25",
+          "state": "F",
+          "price": 15.5,
+          "since": "2026-12-16T16:09:37+01:00",
+          "firstSeen": "2026-12-16T16:09:37+01:00"
+        }
+      },
       "events": [],
-      "lastCheck": "2026-10-15T11:59:37+02:00",
+      "lastCheck": "2026-12-16T16:09:37+01:00",
       "initialized": true
     },
     "2027-01-17": {
@@ -88,7 +97,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:29+01:00",
+      "lastCheck": "2026-12-16T16:09:40+01:00",
       "initialized": true
     },
     "2027-01-31": {
@@ -142,7 +151,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:34+01:00",
+      "lastCheck": "2026-12-16T16:09:45+01:00",
       "initialized": true
     },
     "2027-01-07": {
@@ -259,7 +268,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:32+01:00",
+      "lastCheck": "2026-12-16T16:09:42+01:00",
       "initialized": true
     },
     "2027-02-07": {
@@ -313,7 +322,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:37+01:00",
+      "lastCheck": "2026-12-16T16:09:47+01:00",
       "initialized": true
     },
     "2027-02-14": {
@@ -367,7 +376,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:39+01:00",
+      "lastCheck": "2026-12-16T16:09:49+01:00",
       "initialized": true
     },
     "2027-02-21": {
@@ -421,7 +430,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:41+01:00",
+      "lastCheck": "2026-12-16T16:09:52+01:00",
       "initialized": true
     },
     "2027-02-28": {
@@ -475,7 +484,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:44+01:00",
+      "lastCheck": "2026-12-16T16:09:54+01:00",
       "initialized": true
     },
     "2027-03-07": {
@@ -529,7 +538,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:46+01:00",
+      "lastCheck": "2026-12-16T16:09:56+01:00",
       "initialized": true
     },
     "2027-03-14": {
@@ -583,7 +592,7 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:48+01:00",
+      "lastCheck": "2026-12-16T16:09:59+01:00",
       "initialized": true
     },
     "2027-03-21": {
@@ -637,46 +646,46 @@
           "to": "absent"
         }
       ],
-      "lastCheck": "2026-12-14T00:00:51+01:00",
+      "lastCheck": "2026-12-16T16:10:01+01:00",
       "initialized": true
     },
     "2027-03-28": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-14T00:00:53+01:00",
+      "lastCheck": "2026-12-16T16:10:05+01:00",
       "initialized": true
     },
     "2027-04-04": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-14T00:00:57+01:00",
+      "lastCheck": "2026-12-16T16:10:10+01:00",
       "initialized": true
     },
     "2027-04-11": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-14T00:00:59+01:00",
+      "lastCheck": "2026-12-16T16:10:12+01:00",
       "initialized": true
     },
     "2027-04-18": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-14T00:01:02+01:00",
+      "lastCheck": "2026-12-16T16:10:15+01:00",
       "initialized": true
     },
     "2027-04-25": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-14T00:01:04+01:00",
+      "lastCheck": "2026-12-16T16:10:17+01:00",
       "initialized": true
     },
     "2027-03-30": {
       "services": {},
       "events": [],
-      "lastCheck": "2026-12-14T00:00:55+01:00",
+      "lastCheck": "2026-12-16T16:10:08+01:00",
       "initialized": true,
       "firstCheck": "2026-12-02T11:12:31+01:00"
     }
   },
-  "updated": "2026-12-14T00:01:06+01:00"
+  "updated": "2026-12-16T16:10:18+01:00"
 }
